@@ -1,0 +1,3 @@
+#pragma once
+
+#define INTERSECTION_AVX2 @INTERSECTION_AVX2@

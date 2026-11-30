@@ -1,0 +1,7 @@
+.DS_Store
+/build/
+/results/
+*.csv
+*.eoc
+*.log
+*.out
